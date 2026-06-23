@@ -1,0 +1,31 @@
+# =========================
+# Node.js / React
+# =========================
+frontend/node_modules/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# =========================
+# PHP / Composer
+# =========================
+backend/vendor/
+backend/.env
+backend/.phpunit.result.cache
+backend/*.cache
+
+# =========================
+# IDEs e Editores
+# =========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

@@ -1,0 +1,22 @@
+{
+    "name": "rhbk-demo/backend",
+    "description": "RHBK Demo - Backend API com PHP Slim e Red Hat Build of Keycloak",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "slim/slim": "^4.0",
+        "slim/psr7": "^1.7",
+        "php-di/php-di": "^7.0",
+        "guzzlehttp/guzzle": "^7.9",
+        "firebase/php-jwt": "^6.11 || ^7.0",
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "scripts": {
+        "start": "php -S localhost:8081 -t public"
+    }
+}
